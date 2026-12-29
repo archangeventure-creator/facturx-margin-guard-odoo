@@ -80,4 +80,4 @@ Need to check an EN 16931 CII Factur-X / ZUGFeRD PDF or XML **without uploading 
 
 - **Commander sur l'Odoo Apps Store (`149 €` OPL-1) :** [https://apps.odoo.com/apps/modules/19.0/facturx_margin_guard](https://apps.odoo.com/apps/modules/19.0/facturx_margin_guard)
 - **Validateur Factur-X gratuit 100 % local :** [https://filocis.fr/pa-express/](https://filocis.fr/pa-express/)
-- **Support & partenaires intégrateurs Odoo :** `contact@filora.fr` · [https://filocis.fr](https://filocis.fr)
+- **Support & partenaires intégrateurs Odoo :** `support@archangeventure.com` · [https://archangeventure.com](https://archangeventure.com)
